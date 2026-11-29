@@ -1,6 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.4/Notes-2.4.apk",
-  "notes": "Tell me anything: at the bottom of Today is a box where you type or say anything, and an AI assistant files it in your notes repo: a dated reminder into your reminder list, an idea with your ideas, a fact into its topic's file, and anything else into the inbox folder. Ask it a question and it answers from your notes. Each change it makes is saved as a change of its own and listed under its reply with Undo. Pick the model (Haiku, Sonnet, or Opus) and how deeply it thinks; your pick is kept. It works through your own AI gateway: add its key in Settings, Assistant. Your repo's ASSISTANT.md says where things go. Also fixed: the microphone is asked for before any recording, so a mic button can no longer close the app."
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.9/Notes-2.9.apk",
+  "apkSizeBytes": 41396275,
+  "sha256": "0118e016f054a0376b3a0498e68f49f6f3393252a0cc625d903c7e01674dc034",
+  "notes": "People: Network App is now part of Notes, as the People tab, a private memory of the people you know. Each person is one file in the people folder of your notes repo, contact details included, and the phone keeps no other copy: a change is saved to their file at once and goes up with the next sync, and agents on your PC may edit the files too. The assistant on Today now handles your people as well as your notes: tell it about someone you met, ask who could help with something, or share text and photos to it from other apps. The check-in asks about people your phone or chat apps show that you have not saved, and about anyone added lately without their work or study. People's settings are a card in Settings."
 }
