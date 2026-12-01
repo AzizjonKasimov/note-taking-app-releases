@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.9/Notes-2.9.apk",
-  "apkSizeBytes": 41396275,
-  "sha256": "0118e016f054a0376b3a0498e68f49f6f3393252a0cc625d903c7e01674dc034",
-  "notes": "People: Network App is now part of Notes, as the People tab, a private memory of the people you know. Each person is one file in the people folder of your notes repo, contact details included, and the phone keeps no other copy: a change is saved to their file at once and goes up with the next sync, and agents on your PC may edit the files too. The assistant on Today now handles your people as well as your notes: tell it about someone you met, ask who could help with something, or share text and photos to it from other apps. The check-in asks about people your phone or chat apps show that you have not saved, and about anyone added lately without their work or study. People's settings are a card in Settings."
+  "versionCode": 21,
+  "versionName": "2.10",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.10/Notes-2.10.apk",
+  "apkSizeBytes": 41396271,
+  "sha256": "292602e1d861f8e1a97acb1b9546af4a33d465d4e942f719aa1bf0c3a4d19366",
+  "notes": "Today: what to do first now stands out in a red box at the top, and the things that can wait are folded into one line at the bottom; tap it to see them. Mark any task from its menu as Do first or Can wait, and tap the ticked choice again to take the mark away. Tasks for an event that is today or tomorrow come first by themselves. The 8:00 reminder lists what to do first at the top and only counts what can wait."
 }
