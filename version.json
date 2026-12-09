@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "2.11",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.11/Notes-2.11.apk",
+  "versionCode": 23,
+  "versionName": "2.12",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.12/Notes-2.12.apk",
   "apkSizeBytes": 41429115,
-  "sha256": "1d49824a801887392db928978d8e04894a352a6fcb320b3f608d5872134e793b",
-  "notes": "Open a prep sheet or a cooking guide from Today with one tap. Cooking guides open inside the app: the screen stays on while a timer runs, and the phone vibrates when it ends."
+  "sha256": "62d547466e9fc6b45e70674f60da99aaa688603989fdde86cbea84e1b46d79a0",
+  "notes": "Notes read cleanly on the phone: no metadata at the top, and lines join into normal paragraphs and lists. After you edit a note, the read view shows the new text at once."
 }
