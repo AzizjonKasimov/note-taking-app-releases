@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.10/Notes-2.10.apk",
-  "apkSizeBytes": 41396271,
-  "sha256": "292602e1d861f8e1a97acb1b9546af4a33d465d4e942f719aa1bf0c3a4d19366",
-  "notes": "Today: what to do first now stands out in a red box at the top, and the things that can wait are folded into one line at the bottom; tap it to see them. Mark any task from its menu as Do first or Can wait, and tap the ticked choice again to take the mark away. Tasks for an event that is today or tomorrow come first by themselves. The 8:00 reminder lists what to do first at the top and only counts what can wait."
+  "versionCode": 22,
+  "versionName": "2.11",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.11/Notes-2.11.apk",
+  "apkSizeBytes": 41429115,
+  "sha256": "1d49824a801887392db928978d8e04894a352a6fcb320b3f608d5872134e793b",
+  "notes": "Open a prep sheet or a cooking guide from Today with one tap. Cooking guides open inside the app: the screen stays on while a timer runs, and the phone vibrates when it ends."
 }
