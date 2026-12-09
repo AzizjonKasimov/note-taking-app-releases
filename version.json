@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.12",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.12/Notes-2.12.apk",
-  "apkSizeBytes": 41429115,
-  "sha256": "62d547466e9fc6b45e70674f60da99aaa688603989fdde86cbea84e1b46d79a0",
-  "notes": "Notes read cleanly on the phone: no metadata at the top, and lines join into normal paragraphs and lists. After you edit a note, the read view shows the new text at once."
+  "versionCode": 24,
+  "versionName": "2.13",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.13/Notes-2.13.apk",
+  "apkSizeBytes": 41429663,
+  "sha256": "98d072cf012a0f52c2f41cebbb3ecc4b0efdbad63336c5f58d87c79cf0cc3716",
+  "notes": "The assistant box empties after you send, even when a word is still being typed. Each reply has a Copy button, and holding a word picks any part to copy. Ask for a message or a post, and the reply is that text alone."
 }
