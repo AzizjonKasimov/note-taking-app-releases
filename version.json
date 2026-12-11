@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "2.13",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.13/Notes-2.13.apk",
-  "apkSizeBytes": 41429663,
-  "sha256": "98d072cf012a0f52c2f41cebbb3ecc4b0efdbad63336c5f58d87c79cf0cc3716",
-  "notes": "The assistant box empties after you send, even when a word is still being typed. Each reply has a Copy button, and holding a word picks any part to copy. Ask for a message or a post, and the reply is that text alone."
+  "versionCode": 25,
+  "versionName": "2.14",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.14/Notes-2.14.apk",
+  "apkSizeBytes": 41330323,
+  "sha256": "ac96730ee76b7351f8c0d5e8b673e2460e94c375df19b7ceeb7207fad41a24ef",
+  "notes": "People is now Keep in touch: everyone comes up again 3 months after your last talk, or as often as you pick on their page. Today shows who is due, with Ideas from the assistant (what to follow up about, and a message to copy), Done, and Later, and the 8:00 reminder names them. The check-in and the Needs list are gone, and Notes no longer asks for your contacts."
 }
