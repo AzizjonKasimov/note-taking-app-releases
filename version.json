@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.16",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.16/Butler-2.16.apk",
-  "apkSizeBytes": 41720099,
-  "sha256": "8d111dea5c553576da1efdaeb081f59832c536c9a00e41ea0608788ff42aea25",
-  "notes": "Notes is now Butler, with a new icon. Your notes, settings, and keys stay as they are. Also, since 2.15: the 8:00 and 20:00 reminders are quiet."
+  "versionCode": 28,
+  "versionName": "2.17",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.17/Butler-2.17.apk",
+  "apkSizeBytes": 41753963,
+  "sha256": "45d70de78905c8352b327ff6aa1c1b009a942349e0fed20d60b1a9d5484c9459",
+  "notes": "Links in your notes now open: other notes, folders, and files. You can open a PDF, a picture, or any other file, save it to Downloads, or share it. The search finds files too."
 }
