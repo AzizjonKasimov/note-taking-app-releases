@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "2.18",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.18/Butler-2.18.apk",
+  "versionCode": 30,
+  "versionName": "2.19",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.19/Butler-2.19.apk",
   "apkSizeBytes": 41819301,
-  "sha256": "21163eab368f5d0036ad22cc9cb0f120efa9acd20bf41e677356bfc3cdefa054",
-  "notes": "Long numbered lists, and lists inside lists, show the right words and numbers again. The false 'Changed on the phone and on the PC' warning is gone. Rich text no longer loses letters when you leave a list, paste a long one, or take a suggested word."
+  "sha256": "22337c77383ce7c812babd09f9180b3e040067f01776d496a7832e90319d92ef",
+  "notes": "Cut in Rich text mode keeps the words you cut, so Paste gives them back. A list you paste no longer changes the line below it. To-do lines show a box when you read a note: open, done, or skipped."
 }
