@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.17",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.17/Butler-2.17.apk",
-  "apkSizeBytes": 41753963,
-  "sha256": "45d70de78905c8352b327ff6aa1c1b009a942349e0fed20d60b1a9d5484c9459",
-  "notes": "Links in your notes now open: other notes, folders, and files. You can open a PDF, a picture, or any other file, save it to Downloads, or share it. The search finds files too."
+  "versionCode": 29,
+  "versionName": "2.18",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.18/Butler-2.18.apk",
+  "apkSizeBytes": 41819301,
+  "sha256": "21163eab368f5d0036ad22cc9cb0f120efa9acd20bf41e677356bfc3cdefa054",
+  "notes": "Long numbered lists, and lists inside lists, show the right words and numbers again. The false 'Changed on the phone and on the PC' warning is gone. Rich text no longer loses letters when you leave a list, paste a long one, or take a suggested word."
 }
