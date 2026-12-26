@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "2.15",
-  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.15/Notes-2.15.apk",
-  "apkSizeBytes": 41330323,
-  "sha256": "187cdcba9dbc552743a678939e6b32743c1450b349718ff4b78e41f2dbbbe20d",
-  "notes": "The 8:00 and 20:00 reminders are now quiet: they wait in your notifications, with no sound, vibration, or pop-up."
+  "versionCode": 27,
+  "versionName": "2.16",
+  "apkUrl": "https://github.com/AzizjonKasimov/note-taking-app-releases/releases/download/v2.16/Butler-2.16.apk",
+  "apkSizeBytes": 41720099,
+  "sha256": "8d111dea5c553576da1efdaeb081f59832c536c9a00e41ea0608788ff42aea25",
+  "notes": "Notes is now Butler, with a new icon. Your notes, settings, and keys stay as they are. Also, since 2.15: the 8:00 and 20:00 reminders are quiet."
 }
